@@ -1,10 +1,10 @@
-# Skill Claude: Tulis Bab Skripsi (TI UIR)
+# Skill Claude: Tulis Bab Skripsi (Teknik Informatika)
 
-Skill Claude untuk menulis dan merevisi proposal serta laporan tugas akhir sesuai **Buku Pedoman Penulisan Tugas Akhir Prodi Teknik Informatika FT UIR (2025)**.
+Skill Claude untuk menulis dan merevisi proposal serta laporan tugas akhir sesuai pedoman penulisan tugas akhir **Program Studi Teknik Informatika**. Kalau pedoman prodimu punya aturan yang berbeda, lampirkan atau sebutkan di chat, nanti Claude mengikuti pedomanmu.
 
 Yang dikerjakan skill ini:
 
-- Menyusun Bab I–V, Ringkasan, dan Abstrak sesuai struktur pedoman TA TI UIR.
+- Menyusun Bab I–V, Ringkasan, dan Abstrak sesuai struktur pedoman TA Teknik Informatika.
 - Menulis argumen yang dalam: tinjauan pustaka berupa sintesis, setiap keputusan desain diberi alasan, dan klaim disesuaikan dengan kekuatan buktinya.
 - Menghindari gaya tulisan AI yang generik serta kesalahan bahasa yang sering dicoret dosen.
 - Memparafrase dengan benar, bukan sekadar mengganti sinonim, dengan target similarity Turnitin di bawah 20%.

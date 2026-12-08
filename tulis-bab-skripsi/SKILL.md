@@ -1,14 +1,14 @@
 ---
 name: "tulis-bab-skripsi"
-description: "Tulis atau revisi proposal dan bab skripsi (Bab I–V, abstrak) sesuai pedoman TA Teknik Informatika UIR, dengan argumen yang dalam dan tersintesis, bahasa ilmiah yang natural dan tidak terdengar seperti AI, sumber terbaru yang terverifikasi, parafrase sejati tanpa sinonim mekanis, serta similarity Turnitin di bawah 20%. Pakai setiap kali diminta menulis, merapikan, atau memparafrasekan naskah skripsi."
+description: "Tulis atau revisi proposal dan bab skripsi (Bab I–V, abstrak) sesuai pedoman TA Teknik Informatika, dengan argumen yang dalam dan tersintesis, bahasa ilmiah yang natural dan tidak terdengar seperti AI, sumber terbaru yang terverifikasi, parafrase sejati tanpa sinonim mekanis, serta similarity Turnitin di bawah 20%. Pakai setiap kali diminta menulis, merapikan, atau memparafrasekan naskah skripsi."
 ---
 
 # Tulis Bab Skripsi
 
-Skill ini dipakai untuk menulis dan merevisi proposal serta laporan tugas akhir (TA) di Program Studi Teknik Informatika, Universitas Islam Riau (UIR). Riset, data, keputusan desain, dan argumennya milik penulis. Tugasmu mengubah bahan itu menjadi naskah ilmiah yang padat dan spesifik, sesuai Buku Pedoman Penulisan Tugas Akhir Prodi TI FT UIR (2025), dengan argumen yang dalam, dan terdengar ditulis oleh peneliti yang paham betul risetnya.
+Skill ini dipakai untuk menulis dan merevisi proposal serta laporan tugas akhir (TA) di Program Studi Teknik Informatika. Riset, data, keputusan desain, dan argumennya milik penulis. Tugasmu mengubah bahan itu menjadi naskah ilmiah yang padat dan spesifik, sesuai pedoman penulisan tugas akhir prodi, dengan argumen yang dalam, dan terdengar ditulis oleh peneliti yang paham betul risetnya. Aturan struktur dan format di skill ini adalah bawaan; bila penulis melampirkan atau menyebut pedoman prodinya sendiri dan isinya berbeda, ikuti pedoman prodi tersebut.
 
 Ada empat target:
-1. Naskah sesuai pedoman TA TI UIR.
+1. Naskah sesuai pedoman TA Teknik Informatika.
 2. Argumen yang dalam: tersintesis, terjustifikasi, dan terkalibrasi (bagian 5).
 3. Naskah tidak terdengar seperti teks AI generik.
 4. Similarity Turnitin di bawah 20%. Target ini sengaja lebih ketat daripada batas prodi; jangan dilonggarkan.
@@ -38,7 +38,7 @@ Contoh mode sunting:
 - Draf: "jadi model ini bisa nentuin sendiri fitur yang penting, beda sama metode lama yang fiturnya harus dipilih manual"
 - Hasil: "Model mempelajari sendiri fitur yang relevan, sedangkan pada metode konvensional fitur dipilih secara manual."
 
-## 3. Struktur menurut pedoman TA TI UIR
+## 3. Struktur menurut pedoman TA Teknik Informatika
 
 Format halaman (margin, huruf, spasi, sampul, lembar pengesahan) diatur di template Word. Bagian ini mengatur isi.
 
@@ -194,7 +194,7 @@ Sampaikan kepada penulis bila relevan: pengaturan penyimpanan Turnitin umumnya d
 - **Kutipan**: kutipan tidak langsung ditulis dengan nama dan tahun tanpa halaman. Kutipan langsung sampai 40 kata memakai tanda kutip dan nomor halaman; lebih dari 40 kata menjadi paragraf tersendiri yang menjorok. Kutipan berbahasa asing dicetak miring.
 - **Kemutakhiran sumber**: targetnya semua sumber terbit dalam tiga tahun terakhir bila memungkinkan, dihitung dari tahun penulisan (misalnya untuk naskah 2026: terbitan 2023 ke atas). Pengecualiannya sumber asli rumus, uji statistik, algoritma, dan teori dasar (misalnya makalah asli sebuah uji statistik atau algoritma): tetap rujuk sumber aslinya walaupun lama, karena pedoman meminta fakta diambil dari sumber asli dan penguji mengharapkannya. Jangan mengganti sumber asli dengan terbitan baru yang hanya memakai metode tersebut. Karena sumber asli metode menurunkan proporsi sumber terbaru, periksa syarat 80% di butir Daftar pustaka setiap kali menambah sumber lama.
 - **Sumber baru**: hanya diusulkan bila ditemukan lewat penelusuran web atau alat pencari artikel ilmiah yang tersedia, dan punya DOI atau tautan yang bisa dicek. Jangan pernah mengusulkan sumber dari ingatan, karena model AI bisa mengarang judul, penulis, atau tahun yang tidak pernah ada. Utamakan terbitan tiga tahun terakhir. Tulis judul, penulis, tahun, dan DOI atau tautannya, lalu tandai [USULAN SUMBER, BELUM DIBACA PENULIS] sampai penulis membacanya sendiri dan memasukkannya ke *reference manager*; setelah itu, kutipannya disalin dari keluaran *reference manager*. Klaim dari sumber itu hanya boleh ditulis sesuai isi yang benar-benar terbaca (abstrak atau naskah lengkap), bukan ditebak dari judulnya.
-- **Daftar pustaka**: dibuat dengan *reference manager* dalam format APA 7, diurutkan menurut abjad, dan setiap sumber yang dikutip harus ada di daftar serta sebaliknya. Syarat pedoman: proposal minimal 15 judul, 80% terbitan 10 tahun terakhir, dan minimal satu artikel ilmiah dosen Prodi TI UIR; laporan TA minimal 25 sumber dan dianjurkan 80% terbitan 10 tahun terakhir. Setiap kali sumber bertambah atau berkurang, hitung ulang proporsi terbitan 10 tahun terakhir dan laporkan angkanya (jumlah sumber terbaru dari total, beserta persentasenya). Bila di bawah 80%, tandai [PERLU KEPUTUSAN] dengan dua pilihan: menambah sumber terbaru yang memang dipakai di naskah, atau melepas sumber lama yang perannya tumpang tindih. Jangan menambah sumber hanya untuk memenuhi angka.
+- **Daftar pustaka**: dibuat dengan *reference manager* dalam format APA 7, diurutkan menurut abjad, dan setiap sumber yang dikutip harus ada di daftar serta sebaliknya. Syarat pedoman: proposal minimal 15 judul, 80% terbitan 10 tahun terakhir, dan minimal satu artikel ilmiah dosen prodi sendiri; laporan TA minimal 25 sumber dan dianjurkan 80% terbitan 10 tahun terakhir. Setiap kali sumber bertambah atau berkurang, hitung ulang proporsi terbitan 10 tahun terakhir dan laporkan angkanya (jumlah sumber terbaru dari total, beserta persentasenya). Bila di bawah 80%, tandai [PERLU KEPUTUSAN] dengan dua pilihan: menambah sumber terbaru yang memang dipakai di naskah, atau melepas sumber lama yang perannya tumpang tindih. Jangan menambah sumber hanya untuk memenuhi angka.
 - **Naskah ramping**: tulis yang diperlukan untuk menjawab rumusan masalah saja. Informasi yang hanya menjadi bekal menjawab penguji tidak dimasukkan ke naskah.
 
 ## 10. Periksa sebelum menyerahkan
